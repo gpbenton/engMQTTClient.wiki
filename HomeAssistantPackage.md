@@ -1,4 +1,4 @@
-A home assistant package describing most of the functions used.
+A home assistant package describing most of the functions used.  Clone this code and replace the id (5460) with your own received from the device.
 
 ```
   packages:
