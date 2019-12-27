@@ -1,3 +1,3 @@
 Welcome to the engMQTTClient wiki!
 
-[HomeAssistant Package]
+[HomeAssistant Package](HomeAssistantPackage)
