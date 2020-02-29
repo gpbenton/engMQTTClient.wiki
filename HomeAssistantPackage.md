@@ -244,5 +244,17 @@ A home assistant package describing most of the functions used.  Clone this code
             - binary_sensor.bedroom_trv_battery_voltage_has_fallen_below_2_2v_and_valve_has_been_opened
             - binary_sensor.bedroom_trv_request_for_heat_messaging_is_enabled
             - binary_sensor.bedroom_trv_request_for_heat
+
+
+
+script:
+  send_trv_command:
+    sequence:
+      - service: mqtt.publish
+        data_template:
+          topic: '/energenie/eTRV/Command/{{command}}/{{id}}'
+          payload: 'ON'
+
+
 ```
 
