@@ -1,3 +1,4 @@
+```yaml
 version: '3.4'
 services:
   energenie_mqtt_client:
@@ -21,3 +22,4 @@ services:
       - "8883:8883"
       - "9001:9001"
 
+```
