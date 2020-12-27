@@ -8,6 +8,14 @@ services:
     privileged: true
     working_dir: /opt/energenie_mqtt_client/
     command: ["-h", "mosquitto"]
+    # The following lines are to set debugging
+    # Most useful is to set LOG4C_PRIORITY to debug
+    volumes:
+      - $PWD/engMQTTClient/log4c:/etc/log4c
+    environment:
+      LOG4C_RCPATH: '/etc/log4c/log4crc'
+      LOG4C_PRIORITY: info
+      LOG4C_APPENDER: stdout
 
   mosquitto: 
     container_name: mosquitto
