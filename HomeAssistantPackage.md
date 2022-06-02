@@ -212,7 +212,6 @@ A home assistant package describing most of the functions used.  Clone this code
 
       group:
         bedroom_trv:
-          control: hidden
           entities:
             - sensor.bedroom_temperature
             - input_number.bedroom_temp
@@ -226,7 +225,6 @@ A home assistant package describing most of the functions used.  Clone this code
             - sensor.bedroom_trv_voltage
 
         bedroom_diagnostics:
-          control: hidden
           entities:
             - binary_sensor.bedroom_trv_motor_current_below_expectation
             - binary_sensor.bedroom_trv_motor_current_always_high
